@@ -8,16 +8,26 @@ Turn a messy sales spreadsheet into a clean, formatted Excel report in seconds. 
 
 [Before: messy CSV]
 
-<img width="537" height="627" alt="Screenshot 2026-11-29 150247" src="https://github.com/user-attachments/assets/7cf6a140-4126-4dfc-acc6-17825ba9f018" />
-<img width="532" height="623" alt="Screenshot 2026-11-29 150304" src="https://github.com/user-attachments/assets/0b204ab5-d1a2-4ac0-a25a-511c4b9691db" />
-<img width="565" height="620" alt="Screenshot 2026-11-29 150321" src="https://github.com/user-attachments/assets/6596d1dc-0373-4455-af5d-39fd80be01b4" />
-<img width="592" height="617" alt="Screenshot 2026-11-29 150331" src="https://github.com/user-attachments/assets/c7f90520-87cf-4fdb-a89f-d1d0c55419aa" />
+<img width="1551" height="790" alt="Screenshot 2026-12-04 205045" src="https://github.com/user-attachments/assets/ccef3c73-fe7a-4785-892c-dd2741790a7b" />
+<img width="1547" height="737" alt="Screenshot 2026-12-04 205112" src="https://github.com/user-attachments/assets/de38e3c8-0324-433d-add5-5a9dd0c010a9" />
+<img width="1548" height="761" alt="Screenshot 2026-12-04 205144" src="https://github.com/user-attachments/assets/e804de07-5c17-416b-8da0-bfd22cbb9db5" />
+<img width="1552" height="761" alt="Screenshot 2026-12-04 205200" src="https://github.com/user-attachments/assets/1e704cbf-8c15-4a90-9ad8-b5abf3352f2e" />
+<img width="1545" height="755" alt="Screenshot 2026-12-04 205219" src="https://github.com/user-attachments/assets/7d9e2ff2-efdd-4035-ad97-845109dac0a6" />
 
 
 [After: finished report]
 
-<img width="684" height="266" alt="Screenshot after" src="https://github.com/user-attachments/assets/cd8638e5-3776-4bb1-a62f-3fdd79fa889f" />
-
+<img width="557" height="365" alt="Screenshot 2026-12-04 205414" src="https://github.com/user-attachments/assets/b4bc1601-ea2b-415d-8226-8d69f5a1c911" />
+<img width="1043" height="413" alt="Screenshot 2026-12-04 205423" src="https://github.com/user-attachments/assets/9aae6cd7-2684-4ded-9d6b-5922f6136267" />
+<img width="1393" height="392" alt="Screenshot 2026-12-04 205433" src="https://github.com/user-attachments/assets/2351e69d-bade-4551-b4d0-83ef1a151e9b" />
+<img width="808" height="195" alt="Screenshot 2026-12-04 205442" src="https://github.com/user-attachments/assets/19d66493-c159-417d-a489-4aec72de1492" />
+<img width="687" height="435" alt="Screenshot 2026-12-04 205513" src="https://github.com/user-attachments/assets/7dbd3734-e7c9-41d4-a05f-0a94848c94fd" />
+<img width="1432" height="510" alt="Screenshot 2026-12-04 205523" src="https://github.com/user-attachments/assets/97830594-911b-485c-a464-5024aa8d60ab" />
+<img width="1682" height="777" alt="Screenshot 2026-12-04 205543" src="https://github.com/user-attachments/assets/e3eb6362-379d-494c-bef5-903335b14e4e" />
+<img width="1681" height="777" alt="Screenshot 2026-12-04 205559" src="https://github.com/user-attachments/assets/69281bef-fd8a-4877-a59f-ec93ee508d70" />
+<img width="1686" height="780" alt="Screenshot 2026-12-04 205630" src="https://github.com/user-attachments/assets/4023ff2a-1dc2-4c3d-b92e-22b9d90cfd64" />
+<img width="1683" height="777" alt="Screenshot 2026-12-04 205646" src="https://github.com/user-attachments/assets/364a17fc-c6ae-4907-a77b-9ca96970f207" />
+<img width="1683" height="753" alt="Screenshot 2026-12-04 205702" src="https://github.com/user-attachments/assets/da34834b-e0e8-40a0-8ec4-6f0e1bc4a652" />
 
 
 ## The problem
@@ -124,7 +134,7 @@ I build custom data cleaning and reporting automations for spreadsheets, CSV exp
 
 - **Fiverr:** _your profile link_
 - **Upwork:** _your profile link_
-- **Email:** _prashuram2nd@gmail.com_
+- **Email:** _rammajhi240@gmail.com_
 
 ## License
 
